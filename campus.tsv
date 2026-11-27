@@ -1,0 +1,9 @@
+# from	to	minutes
+Residence	Library	6
+Residence	Gym	3
+Gym	Library	2
+Gym	Lab	9
+Library	Lab	4
+Lab	Station	5
+Library	Station	12
+Field	Greenhouse	2
